@@ -1,0 +1,4 @@
+section,content
+Introduction,This is the main app setup
+API,Use this endpoint for data: /api/v1/data
+Troubleshooting,Error 404: Check your API key
